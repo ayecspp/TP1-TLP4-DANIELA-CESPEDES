@@ -1,0 +1,24 @@
+{
+  "name": "tp1-daniela-cespedes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/main.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tomy2039/tp1-ramos-tomas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Tomy2039/tp1-ramos-tomas/issues"
+  },
+  "homepage": "https://github.com/Tomy2039/tp1-ramos-tomas#readme",
+  "devDependencies": {
+    "tsx": "^4.20.5"
+  }
+}
